@@ -15,15 +15,53 @@ Intro: A practical introduction to the engine, its Cypher dialect, and the featu
 
 RiaGraph is an embedded property graph database with a Cypher query interface. It is a fork of Ladybug, itself a fork of Kùzu, and prioritizes quality and reliability.
 
-RiaGraph packages are not yet published to public package registries. Build from source or check the [release artifacts](https://github.com/cntSafety/RiaGraph/releases). The core library and shell can be built with:
+Choose an installation method below, or browse the [release artifacts](https://github.com/cntSafety/RiaGraph/releases).
 
+<fieldset class="install-tabs" markdown="1">
+<legend>Installation method</legend>
+<input type="radio" name="installation" id="install-python" checked>
+<label for="install-python">Python</label>
+<input type="radio" name="installation" id="install-source">
+<label for="install-source">From source</label>
+<input type="radio" name="installation" id="install-node">
+<label for="install-node">Node.js <span>Coming soon</span></label>
+
+<div class="install-panel install-python" markdown="1">
+
+Install the Python package from [PyPI](https://pypi.org/project/riagraph/):
+
+```sh
+pip install riagraph
 ```
+
+Import it in Python as `riag`.
+
+</div>
+
+<div class="install-panel install-source" markdown="1">
+
+Build the core library and shell from source:
+
+```sh
 git clone https://github.com/cntSafety/RiaGraph.git
 cd RiaGraph
 make release
 ```
 
-For prerequisites and build options, see the [source build guide](https://github.com/cntSafety/RiaGraph/blob/main/CONTRIBUTING.md).
+See the [source build guide](https://github.com/cntSafety/RiaGraph/blob/main/CONTRIBUTING.md) for prerequisites and build options.
+
+</div>
+
+<div class="install-panel install-node" markdown="1">
+
+The Node.js package is not yet available on npm. Once published, the planned installation command is:
+
+```sh
+npm install @riagraph/core
+```
+
+</div>
+</fieldset>
 
 <div class="note" markdown="1">
 
